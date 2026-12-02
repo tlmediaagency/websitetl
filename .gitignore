@@ -1,0 +1,11 @@
+# Never commit secrets or local files
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.sqlite
+*.log
+.DS_Store
+node_modules/
+.dev.vars
